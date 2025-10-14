@@ -42,7 +42,7 @@ function Homepage() {
     <main className='mainhome'>
       <video
         className="bg-video"
-        src={bgVideo}
+        src="https://res.cloudinary.com/dmg5f6opa/video/upload/v1760457305/background_trmnjb.mp4"
         autoPlay
         loop
         muted
@@ -56,7 +56,8 @@ function Homepage() {
         </div>
 
         <div style={{ display: 'flex', justifyContent: 'center', width: '100%' }}>
-          <button style={{backgroundColor:'rgb(0, 255, 30)',padding:'10px 40px',borderRadius:'30px',textAlign:'center',color:'white',marginBottom:'20px'}}>Contact</button>
+          <button  class='contact-btn' >Contact</button>
+          
         </div>
     </main>
     <Service/>

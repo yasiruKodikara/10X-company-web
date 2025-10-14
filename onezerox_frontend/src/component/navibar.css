@@ -1,5 +1,7 @@
 /* Use relative units and flexbox for layout */
 
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single+Ink:wght@100..900&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Fredoka:wdth,wght@100.1,700&display=swap');
+
 .home{
     display: flex;
     flex-direction: row;
@@ -13,7 +15,7 @@
     position: sticky;
     top: 0;
     width: 100%;
-    padding: 1vw 4vw;
+    padding: 3vw 5vw;
     background:none;
     z-index: 100;
     box-sizing: border-box;
@@ -39,7 +41,8 @@
 button {
     background: none;
     border: none;
-    font-family: 'Inter', sans-serif;
+    font-weight: bold;
+    font-family: 'Exo 2', sans-serif;
     font-size: 1.5rem;
     cursor: pointer;
     transition: color 0.2s;
