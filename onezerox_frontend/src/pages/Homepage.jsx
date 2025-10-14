@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import './homepage.css'
 import NaviBar from '../component/NaviBar'
 import Footer from '../component/Footer'
-import bgVideo from '../videos/background.mp4';
+
 import Service from '../component/Service';
 import Tec from '../component/Tec';
 import Teamm from '../component/Teamm';
